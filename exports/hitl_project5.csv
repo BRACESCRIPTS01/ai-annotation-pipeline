@@ -1,0 +1,20 @@
+image,score,group,drafts,final,correct,wrong,missed,perfect,seconds
+pool_06.jpg,0.28,low  (<0.50),1,1,1,0,0,True,6.2
+pool_01.jpg,0.33,low  (<0.50),5,5,5,0,0,True,87.2
+pool_15.jpg,0.49,low  (<0.50),7,13,7,0,6,False,72.3
+pool_11.jpg,0.5,mid  (0.50-0.89),1,2,0,1,2,False,44.9
+pool_16.jpg,0.58,mid  (0.50-0.89),4,8,4,0,4,False,43.8
+pool_02.jpg,0.69,mid  (0.50-0.89),4,6,4,0,2,False,65.2
+pool_13.jpg,0.78,mid  (0.50-0.89),1,7,1,0,6,False,91.1
+pool_04.jpg,0.89,mid  (0.50-0.89),1,1,1,0,0,True,21.0
+pool_05.jpg,0.89,mid  (0.50-0.89),1,1,1,0,0,True,7.7
+pool_03.jpg,1.0,EMPTY (no drafts),0,6,0,0,6,False,108.8
+pool_07.jpg,1.0,EMPTY (no drafts),0,0,0,0,0,True,13.9
+pool_08.jpg,1.0,EMPTY (no drafts),0,1,0,0,1,False,78.2
+pool_09.jpg,1.0,EMPTY (no drafts),0,2,0,0,2,False,45.8
+pool_10.jpg,1.0,EMPTY (no drafts),0,3,0,0,3,False,76.5
+pool_12.jpg,1.0,EMPTY (no drafts),0,0,0,0,0,True,11.0
+pool_14.jpg,1.0,EMPTY (no drafts),0,1,0,0,1,False,47.8
+pool_17.jpg,1.0,EMPTY (no drafts),0,4,0,0,4,False,50.9
+pool_18.jpg,1.0,EMPTY (no drafts),0,1,0,0,1,False,16.6
+pool_19.jpg,1.0,EMPTY (no drafts),0,0,0,0,0,True,6.9

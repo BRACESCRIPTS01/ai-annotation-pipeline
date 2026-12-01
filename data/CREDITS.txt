@@ -1,0 +1,124 @@
+IMAGE CREDITS - Lesson 2 practice dataset (v2: full attribution, nothing truncated)
+Source: Wikimedia Commons. Images were resized to max 640 px (a modification).
+CC BY / CC BY-SA require attribution; CC BY-SA also requires sharing adaptations under the same license.
+License info is from Wikimedia Commons metadata at download time.
+
+img_01.jpg
+  Title:       L&B Spumoni Gardens pizza (41436).jpg
+  Author:      Rhododendrites
+  License:     CC BY-SA 4.0  (https://creativecommons.org/licenses/by-sa/4.0)
+  Source page: https://commons.wikimedia.org/wiki/File:L%26B_Spumoni_Gardens_pizza_(41436).jpg
+
+img_02.jpg
+  Title:       Facade of the Edifício Banco Sul Americano, Avenida Paulista, São Paulo.jpg
+  Author:      Wilfredor
+  License:     CC BY-SA 4.0  (https://creativecommons.org/licenses/by-sa/4.0)
+  Source page: https://commons.wikimedia.org/wiki/File:Facade_of_the_Edif%C3%ADcio_Banco_Sul_Americano,_Avenida_Paulista,_S%C3%A3o_Paulo.jpg
+
+img_03.jpg
+  Title:       Liver yellow dog in the water looking at viewer at golden hour in Don Det Laos.jpg
+  Author:      Basile Morin
+  License:     CC BY-SA 4.0  (https://creativecommons.org/licenses/by-sa/4.0)
+  Source page: https://commons.wikimedia.org/wiki/File:Liver_yellow_dog_in_the_water_looking_at_viewer_at_golden_hour_in_Don_Det_Laos.jpg
+
+img_04.jpg
+  Title:       1969 Toyota Corolla 1200.jpg
+  Author:      TTTNIS
+  License:     CC0  (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+  Source page: https://commons.wikimedia.org/wiki/File:1969_Toyota_Corolla_1200.jpg
+
+img_05.jpg
+  Title:       Christmas table (Serbian cuisine).jpg
+  Author:      Petar Milošević
+  License:     CC BY-SA 4.0  (https://creativecommons.org/licenses/by-sa/4.0)
+  Source page: https://commons.wikimedia.org/wiki/File:Christmas_table_(Serbian_cuisine).jpg
+
+img_06.jpg
+  Title:       13-09-01-kochtreffen-wien-RalfR-02.jpg
+  Author:      Ralf Roletschek
+  License:     CC BY 3.0  (https://creativecommons.org/licenses/by/3.0)
+  Source page: https://commons.wikimedia.org/wiki/File:13-09-01-kochtreffen-wien-RalfR-02.jpg
+
+img_07.jpg
+  Title:       Paris Motor Show 2018, Paris (1Y7A2111).jpg
+  Author:      Matti Blume
+  License:     CC BY-SA 4.0  (https://creativecommons.org/licenses/by-sa/4.0)
+  Source page: https://commons.wikimedia.org/wiki/File:Paris_Motor_Show_2018,_Paris_(1Y7A2111).jpg
+
+img_08.jpg
+  Title:       AvMalecon-LaHabanaCuba-04735.jpg
+  Author:      Ezarate This is a retouched picture , which means that it has been digitally altered from its original version. Modifications: rebuild from raw fixing light compensation in shadows and lights, White balance, tonemaping balance, fix lens distortion, fix vertical distortions, remove dust spots, noise reduction and chromatic aberration fix, cut element distracting and remove oil spot and finally export in full jpeg quality by The Photographer 13:39, 12 February 2017 (UTC) .
+  License:     CC BY-SA 4.0  (https://creativecommons.org/licenses/by-sa/4.0)
+  Source page: https://commons.wikimedia.org/wiki/File:AvMalecon-LaHabanaCuba-04735.jpg
+
+img_09.jpg
+  Title:       Illuminated facade of a 3-storey restaurant with Japanese signs and red paper lanterns, Chiyoda, Tokyo.jpg
+  Author:      Basile Morin
+  License:     CC BY-SA 4.0  (https://creativecommons.org/licenses/by-sa/4.0)
+  Source page: https://commons.wikimedia.org/wiki/File:Illuminated_facade_of_a_3-storey_restaurant_with_Japanese_signs_and_red_paper_lanterns,_Chiyoda,_Tokyo.jpg
+
+img_10.jpg
+  Title:       Robert De Niro KVIFF portrait.jpg
+  Author:      che (Please credit as "Petr Novák, Wikipedia" in case you use this outside Wikimedia projects.)
+  License:     CC BY-SA 2.5  (https://creativecommons.org/licenses/by-sa/2.5)
+  Source page: https://commons.wikimedia.org/wiki/File:Robert_De_Niro_KVIFF_portrait.jpg
+
+img_11.jpg
+  Title:       Dhole(Asiatic wild dog).jpg
+  Author:      Davidvraju
+  License:     CC BY-SA 4.0  (https://creativecommons.org/licenses/by-sa/4.0)
+  Source page: https://commons.wikimedia.org/wiki/File:Dhole(Asiatic_wild_dog).jpg
+
+img_12.jpg
+  Title:       Lunch dish (pumpkin sauce, potatoes and chicken steak).jpg
+  Author:      Petar Milošević
+  License:     CC BY-SA 4.0  (https://creativecommons.org/licenses/by-sa/4.0)
+  Source page: https://commons.wikimedia.org/wiki/File:Lunch_dish_(pumpkin_sauce,_potatoes_and_chicken_steak).jpg
+
+img_13.jpg
+  Title:       Young men smiling with teeth, studio portrait.jpg
+  Author:      Dmitry Makeev
+  License:     CC BY-SA 4.0  (https://creativecommons.org/licenses/by-sa/4.0)
+  Source page: https://commons.wikimedia.org/wiki/File:Young_men_smiling_with_teeth,_studio_portrait.jpg
+
+img_14.jpg
+  Title:       Human–canine friendship - girl hugging her dog tightly at golden hour in Laos.jpg
+  Author:      Basile Morin
+  License:     CC BY-SA 4.0  (https://creativecommons.org/licenses/by-sa/4.0)
+  Source page: https://commons.wikimedia.org/wiki/File:Human%E2%80%93canine_friendship_-_girl_hugging_her_dog_tightly_at_golden_hour_in_Laos.jpg
+
+img_15.jpg
+  Title:       Illuminated white and purple facade of the office building Rohm Semiconductor in Kyoto, Japan.jpg
+  Author:      Basile Morin
+  License:     CC BY-SA 4.0  (https://creativecommons.org/licenses/by-sa/4.0)
+  Source page: https://commons.wikimedia.org/wiki/File:Illuminated_white_and_purple_facade_of_the_office_building_Rohm_Semiconductor_in_Kyoto,_Japan.jpg
+
+img_16.jpg
+  Title:       Woman in a headwrap in Quebec City.jpg
+  Author:      Wilfredor
+  License:     CC0  (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+  Source page: https://commons.wikimedia.org/wiki/File:Woman_in_a_headwrap_in_Quebec_City.jpg
+
+img_17.jpg
+  Title:       Portrait of a young woman wearing a gray balaclava.jpg
+  Author:      Basile Morin
+  License:     CC BY-SA 4.0  (https://creativecommons.org/licenses/by-sa/4.0)
+  Source page: https://commons.wikimedia.org/wiki/File:Portrait_of_a_young_woman_wearing_a_gray_balaclava.jpg
+
+img_18.jpg
+  Title:       Parked bicycle with graffitied building facade and doors in Amsterdam.jpg
+  Author:      Basile Morin
+  License:     CC BY-SA 4.0  (https://creativecommons.org/licenses/by-sa/4.0)
+  Source page: https://commons.wikimedia.org/wiki/File:Parked_bicycle_with_graffitied_building_facade_and_doors_in_Amsterdam.jpg
+
+img_19.jpg
+  Title:       DTM car mercedes2006 Haekkinen racing.jpg
+  Author:      user:AngMoKio
+  License:     CC BY-SA 2.5  (https://creativecommons.org/licenses/by-sa/2.5)
+  Source page: https://commons.wikimedia.org/wiki/File:DTM_car_mercedes2006_Haekkinen_racing.jpg
+
+img_20.jpg
+  Title:       DSC09611a Search and Rescue Dog, Austrian Red Cross Perchtoldsdorf, 2024-10.jpg
+  Author:      Aciarium
+  License:     CC BY 4.0  (https://creativecommons.org/licenses/by/4.0)
+  Source page: https://commons.wikimedia.org/wiki/File:DSC09611a_Search_and_Rescue_Dog,_Austrian_Red_Cross_Perchtoldsdorf,_2024-10.jpg

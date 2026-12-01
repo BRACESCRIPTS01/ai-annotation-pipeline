@@ -1,0 +1,20 @@
+# SECRETS - never upload
+.env
+*.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Images and big files (other people's photos, too big)
+data/images/
+data/boxes/
+data/pool/
+exports/yolo_pack/
+*.zip
+
+# Logs (local only)
+logs/
+# Drawn previews (other people's photos)
+exports/preview/

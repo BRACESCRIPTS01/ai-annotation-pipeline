@@ -1,0 +1,33 @@
+image,result,your_label,gemini_label,iou
+img_03.jpg,MATCH,Animal,Animal,0.97
+img_04.jpg,MATCH,Car,Car,0.98
+img_04.jpg,MATCH,Car,Car,0.97
+img_04.jpg,MATCH,Car,Car,0.81
+img_04.jpg,MATCH,Person,Person,0.54
+img_04.jpg,MISSED by Gemini,Person,,
+img_04.jpg,EXTRA from Gemini,,Person,
+img_04.jpg,EXTRA from Gemini,,Person,
+img_04.jpg,EXTRA from Gemini,,Person,
+img_04.jpg,EXTRA from Gemini,,Person,
+img_07.jpg,MATCH,Car,Car,0.99
+img_07.jpg,MATCH,Car,Car,0.92
+img_07.jpg,MATCH,Car,Car,0.83
+img_07.jpg,MATCH,Person,Person,0.75
+img_07.jpg,MATCH,Person,Person,0.75
+img_07.jpg,MATCH,Person,Person,0.71
+img_07.jpg,MISSED by Gemini,Car,,
+img_07.jpg,MISSED by Gemini,Person,,
+img_07.jpg,EXTRA from Gemini,,Car,
+img_07.jpg,EXTRA from Gemini,,Person,
+img_08.jpg,MATCH,Car,Car,0.9
+img_08.jpg,MATCH,Car,Car,0.67
+img_10.jpg,MATCH,Person,Person,0.94
+img_11.jpg,MATCH,Animal,Animal,0.89
+img_13.jpg,MATCH,Person,Person,0.98
+img_14.jpg,MATCH,Animal,Animal,0.97
+img_14.jpg,MATCH,Person,Person,0.94
+img_16.jpg,MATCH,Person,Person,0.96
+img_16.jpg,EXTRA from Gemini,,Person,
+img_17.jpg,MATCH,Person,Person,0.98
+img_19.jpg,MATCH,Car,Car,0.95
+img_20.jpg,MATCH,Animal,Animal,0.96
