@@ -9,7 +9,7 @@ An end-to-end data-annotation project: hand labelling, quality control, AI pre-l
 | Skill | What I did | Result |
 |---|---|---|
 | Annotation | Labelled 20 images (classification) and 12 images with bounding boxes (Person / Car / Animal) in Label Studio | 25 boxes, later improved to 29 |
-| Guidelines & QC | Wrote annotation guidelines (v2), measured agreement between annotators and scored labels against a gold key | Cohen's kappa 0.875 |
+| Guidelines & QC | Wrote annotation guidelines (v2), practised agreement scoring and reached Cohen's kappa 0.875 against a simulated second annotator |
 | Formats | Converted between Label Studio JSON, YOLO and CSV | `scripts/convert_to_yolo.py` |
 | Automation | Label Studio API scripts, a daily scheduled pipeline and a webhook listener | `scripts/pipeline.py`, `scripts/webhook_listener.py` |
 | LLM pre-labelling | Gemini API drafts labels and boxes; a human reviews them | Boxes: 88% recall, 76% precision, average IoU 0.88; review kept 27 of 29 drafts |
